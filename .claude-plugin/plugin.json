@@ -1,0 +1,23 @@
+{
+  "name": "hoja-de-ruta",
+  "version": "1.0.0",
+  "description": "Shows the goal and phases of the plan your Claude Code session is working on: a band above the prompt and a side pane, read from a plain Markdown roadmap.",
+  "author": { "name": "Adrià Martínez" },
+  "homepage": "https://github.com/AdriaMG98/hoja-de-ruta",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "plansDir": {
+      "type": "string",
+      "title": "Plans folder",
+      "description": "Folder with your plan files, relative to the project root (for example plans or docs/plans).",
+      "default": "plans"
+    },
+    "writeLinkFile": {
+      "type": "boolean",
+      "title": "Write link file",
+      "description": "Also write ~/.claude/state/plan-<session_id>.json with the linked plan, for your own scripts and hooks.",
+      "default": false
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "hoja-de-ruta",
+  "owner": { "name": "Adrià Martínez" },
+  "description": "The hoja-de-ruta mod for Claude Code: your plan's roadmap above the prompt.",
+  "plugins": [{ "name": "hoja-de-ruta", "source": "./" }]
+}
